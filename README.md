@@ -19,7 +19,8 @@
 В главной функции создаются три объекта `Time` с секундами 10, 10000 и 100000. Для каждого вызывается `Print()`.
 
 ### Тестирование
-<img width="341" height="118" alt="Снимок экрана 2026-12-04 085817" src="https://github.com/user-attachments/assets/ebe4bf7e-ba27-4e4c-b52b-59a841c13089" />
+<img width="467" height="265" alt="изображение" src="https://github.com/user-attachments/assets/34b2d35c-099e-4075-b89e-6f0317f21da1" />
+
 
 
 ---
