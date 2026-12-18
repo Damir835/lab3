@@ -1,4 +1,4 @@
-#include "lab_time.h"
+#include "time.h"
 
 #include <iomanip>
 #include <sstream>
