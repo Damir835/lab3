@@ -39,7 +39,8 @@
 ### Тестирование
 *Внимание: тестирование заданий 1.5 и 4.3 объединено, так как в функции `main` вывод для них сформирован в одном общем блоке.*
 
-<img width="872" height="187" alt="Снимок экрана 2026-12-04 085955" src="https://github.com/user-attachments/assets/6a26531f-f362-4a4a-9686-e4870ca50aba" />
+<img width="527" height="262" alt="изображение" src="https://github.com/user-attachments/assets/24d196d2-b6a7-4062-940f-9562e7e0c8ef" />
+
 
 
 ---
@@ -60,8 +61,11 @@
 
 ### Тестирование
 *Внимание: тестирование заданий 2.4 и 3.4 объединено, так как в функции `main` вывод для них сформирован в одном общем блоке. На скриншоте видно, как сотрудники автоматически добавляются в отдел и как работает вывод их текстового представления с учетом начальника.*
+<img width="472" height="230" alt="Снимок экрана 2026-12-18 145126" src="https://github.com/user-attachments/assets/4186b389-d3e3-4903-a0e6-7612facd7729" />
+<img width="582" height="256" alt="Снимок экрана 2026-12-18 145143" src="https://github.com/user-attachments/assets/50d2846c-a8e0-424a-84df-a7037d173d8b" />
 
-<img width="711" height="282" alt="Снимок экрана 2026-12-04 090213" src="https://github.com/user-attachments/assets/5755fb09-eb16-418d-8cbb-70662ee3cb10" />
+
+
 
 
 ---
@@ -82,5 +86,8 @@
 В главной функции создается пистолет с 3 патронами. В цикле выполняется 5 выстрелов (первые 3 будут успешными, оставшиеся 2 — осечка). Выводится количество оставшихся патронов.
 
 ### Тестирование
-<img width="705" height="245" alt="Снимок экрана 2026-12-04 090220" src="https://github.com/user-attachments/assets/3d66e7ae-4fb5-4af4-a5af-38d17eb48611" />
+<img width="382" height="230" alt="Снимок экрана 2026-12-18 145255" src="https://github.com/user-attachments/assets/10182f9b-7901-4c19-bf92-df9f52595899" />
+<img width="397" height="325" alt="Снимок экрана 2026-12-18 145300" src="https://github.com/user-attachments/assets/3f596d4e-5923-494a-b9bf-e041b122993b" />
+
+
 
